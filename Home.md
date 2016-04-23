@@ -5,3 +5,8 @@ Useful links:
 
 [Spectrogram in JS](http://bl.ocks.org/vlandham/9313904)
 
+[Recording audio to a file](https://github.com/thomasboyt/web-audio-recording-demo)
+
+[Drag and drop audio loading](https://github.com/kylestetz/AudioDrop)
+
+[Live volume indicator](http://thecodeplayer.com/walkthrough/5b66bac8ec98ba14a80ca0c83169d51f)
