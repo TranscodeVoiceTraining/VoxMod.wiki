@@ -15,3 +15,5 @@ Useful links:
 [Tutorial for html5 audio](http://www.smartjava.org/content/exploring-html5-web-audio-visualizing-sound)
 
 [Working live audio analysis example](https://mdn.github.io/voice-change-o-matic/)
+
+[Pitch detection libraries](https://github.com/peterkhayes/pitchfinder#finding-the-pitch-of-a-webaudio-audiobuffer-in-the-browser)
