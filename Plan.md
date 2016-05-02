@@ -22,7 +22,7 @@ Current status: samples your voice and detects pitch and pitch variance. Display
 - Need to store data about each recording - time, pitch etc.
 - Ability to add other tags to the recording data for context (e.g. 'early in morning', 'getting over a cold' etc.)
 - Option to save voice clip - either to a local file or to a database
-- Detect other gendered voice markers
+- Detect [[other gendered voice markers|voice-analysis]]
 
 ## Goal setting
 Current status: still at the brainstorming stage I think. The following is just ideas I remember being suggested
