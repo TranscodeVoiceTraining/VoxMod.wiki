@@ -18,6 +18,7 @@ Current status:
 - Highcharts chart working on graph.html and .js.
 - Only integration with website is through link on recording page
 - Graph displays the historical voice frequency analysis data stored for the user.
+
 TODO:
 - Need to be able to switch between displaying frequency and other voice data
 - Styling? It's currently using standard styles.
@@ -28,6 +29,7 @@ Current status:
 - samples your voice and detects pitch and pitch variance.
 - Displays real time graph.
 - Stores data about each recording - time, pitch etc.
+
 TODO:
 - Ability to add other tags to the recording data for context (e.g. 'early in morning', 'getting over a cold' etc.)
 - Option to save voice clip - either to a local file or to a database
