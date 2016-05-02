@@ -7,8 +7,10 @@ Current status: Static png image in place on website. Content for some of the tr
 - ...
 
 ## Data storage
-Curent status: None
-- Get local storage set up
+Curent status:
+- Key value local storage set up in storage.js
+
+TODO:
 - Consider setting up some kind of server and database
 
 ## Data tracking graph
