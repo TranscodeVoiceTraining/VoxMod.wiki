@@ -12,14 +12,21 @@ Curent status: None
 - Consider setting up some kind of server and database
 
 ## Data tracking graph
-Current status: Highcharts chart working on graph.html and .js. Running off hard coded dummy data. Not integrated with website (I don't think.)
-- Graph should display the data stored for the user, rather than dummy data
+Current status: 
+- Highcharts chart working on graph.html and .js.
+- Only integration with website is through link on recording page
+- Graph displays the historical voice frequency analysis data stored for the user.
+TODO:
+- Need to be able to switch between displaying frequency and other voice data
 - Styling? It's currently using standard styles.
 - Needs to be integrated with the rest of the website - have a link to it in a menu?
 
 ## Recording and analysis
-Current status: samples your voice and detects pitch and pitch variance. Displays real time graph.
-- Need to store data about each recording - time, pitch etc.
+Current status: 
+- samples your voice and detects pitch and pitch variance.
+- Displays real time graph.
+- Stores data about each recording - time, pitch etc.
+TODO:
 - Ability to add other tags to the recording data for context (e.g. 'early in morning', 'getting over a cold' etc.)
 - Option to save voice clip - either to a local file or to a database
 - Detect [[other gendered voice markers|voice-analysis]]
